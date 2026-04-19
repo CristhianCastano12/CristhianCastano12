@@ -35,8 +35,8 @@ focus      = ["Causal Inference", "Product Analytics", "Experimentation"]
 
 ### Contacto
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Cristhian%20Castaño-0A66C2?style=flat-square&logo=linkedin)](https://linkedin.com/in/tu-perfil)
-[![Email](https://img.shields.io/badge/Email-contacto-D14836?style=flat-square&logo=gmail)](mailto:tu@email.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Cristhian%20Castaño-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/cristhian-c-6260231a8/)
+[![Email](https://img.shields.io/badge/Email-contacto-D14836?style=flat-square&logo=gmail)](mailto:crcastanog@unal.edu.co)
 
 ---
 
