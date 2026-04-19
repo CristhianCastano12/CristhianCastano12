@@ -18,7 +18,7 @@ Estudiante de Ingeniería Industrial en Colombia. Actualmente construyendo el pu
 
 ```python
 languages  = ["Python", "SQL"]
-libraries  = ["pandas", "scikit-learn", "matplotlib", "seaborn", "statsmodels"]
+libraries  = ["pandas", "scikit-learn", "matplotlib", "seaborn", "statsmodels","pyarrow"]
 tools      = ["Power BI", "Git", "Jupyter", "dbt (aprendiendo)"]
 focus      = ["Causal Inference", "Product Analytics", "Experimentation"]
 ```
