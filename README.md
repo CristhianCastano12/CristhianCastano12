@@ -1,16 +1,43 @@
-## Hi there 👋
+# Cristhian Castaño García
 
-<!--
-**CristhianCastano12/CristhianCastano12** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Data Scientist** — enfocado en producto, experimentación y decisiones causales.
 
-Here are some ideas to get you started:
+Estudiante de Ingeniería Industrial en Colombia. Actualmente construyendo el puente entre análisis riguroso y decisiones de producto. Me interesan los sistemas donde los datos no solo describen, sino que responden *¿qué hubiera pasado si...?*
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### Lo que estoy construyendo
+
+- 🔬 Análisis de comportamiento de usuario en apps fintech colombianas usando datos públicos y scraping
+- 📖 Estudiando inferencia causal aplicada (Hernán & Robins · Facure · Cunningham)
+- 🧪 Aprendiendo diseño experimental y A/B testing desde fundamentos
+
+---
+
+### Stack técnico
+
+```python
+languages  = ["Python", "SQL"]
+libraries  = ["pandas", "scikit-learn", "matplotlib", "seaborn", "statsmodels"]
+tools      = ["Power BI", "Git", "Jupyter", "dbt (aprendiendo)"]
+focus      = ["Causal Inference", "Product Analytics", "Experimentation"]
+```
+
+---
+
+### Experiencia
+
+- **Bancolombia** — Data Analytics Intern
+- **Semillero de Investigación** — IA aplicada a logística y cadena de frío
+- **Fulbright** — Programa de investigación internacional
+
+---
+
+### Contacto
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Cristhian%20Castaño-0A66C2?style=flat-square&logo=linkedin)](https://linkedin.com/in/tu-perfil)
+[![Email](https://img.shields.io/badge/Email-contacto-D14836?style=flat-square&logo=gmail)](mailto:tu@email.com)
+
+---
+
+<sub>Inglés C1 · Medellín, Colombia · Abierto a roles remotos en producto y datos</sub>
